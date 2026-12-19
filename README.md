@@ -1,3 +1,11 @@
+### Hi, I'm Wakuma!
+
+👨‍💻 Software Engineer sharing my journey and learnings in tech.  
+🎓 Studied [Software Engineering](https://www.wku.edu.et/en/index.php/en/) at Wolkite University, Ethiopia.  
+🌱 Currently learning Backend Development.
+
+ [![Wakuma's GitHub stats](https://github-readme-stats.vercel.app/api?username=wakuma-dev)](https://github.com/wakuma-dev/github-readme-stats)
+
 <p align="center">Hey 👋, Welcome to My Github Zone!</p>
 <p align="left">🧑‍💻 Full-Stack Web Developer</p>
 <p align="left">🚀 Building intelligent web applications with Next.js, TypeScript, and the MERN stack. </p>
