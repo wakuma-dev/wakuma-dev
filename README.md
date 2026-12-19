@@ -6,6 +6,16 @@
 
  [![Wakuma's GitHub stats](https://github-readme-stats.vercel.app/api?username=wakuma-dev)](https://github.com/wakuma-dev/github-readme-stats)
 
+ ### 🛠️ Languages and Tools
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,tailwind,nodejs,express,mongodb,git,github,vscode,firebase,vitest&perline=8" />
+  <img src="https://cdn.simpleicons.org/tanstack/FF4154" width="48" height="48" alt="TanStack Router and Table" />
+  <img src="https://cdn.simpleicons.org/zod/3068B7" width="48" height="48" alt="Zod" />
+  <img src="https://cdn.simpleicons.org/zustand/443E38" width="48" height="48" alt="Zustand" />
+  <img src="https://cdn.simpleicons.org/testinglibrary/E33332" width="48" height="48" alt="React Testing Library" />
+  <img src="https://cdn.simpleicons.org/shadcnui/FFFFFF" width="48" height="48" alt="shadcn/ui" />
+</p>
+
 <p align="center">Hey 👋, Welcome to My Github Zone!</p>
 <p align="left">🧑‍💻 Full-Stack Web Developer</p>
 <p align="left">🚀 Building intelligent web applications with Next.js, TypeScript, and the MERN stack. </p>
