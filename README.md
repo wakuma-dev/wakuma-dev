@@ -4,17 +4,14 @@
 🎓 Studied [Software Engineering](https://www.wku.edu.et/en/index.php/en/) at Wolkite University, Ethiopia.  
 🌱 Currently learning Backend Development.
 
- [![Wakuma's GitHub stats](https://github-readme-stats.vercel.app/api?username=wakuma-dev)](https://github.com/wakuma-dev/github-readme-stats)
+
 
  ### 🛠️ Languages and Tools
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,tailwind,nodejs,express,mongodb,git,github,vscode,firebase,vitest&perline=8" />
-  <img src="https://cdn.simpleicons.org/tanstack/FF4154" width="48" height="48" alt="TanStack Router and Table" />
-  <img src="https://cdn.simpleicons.org/zod/3068B7" width="48" height="48" alt="Zod" />
-  <img src="https://cdn.simpleicons.org/zustand/443E38" width="48" height="48" alt="Zustand" />
-  <img src="https://cdn.simpleicons.org/testinglibrary/E33332" width="48" height="48" alt="React Testing Library" />
-  <img src="https://cdn.simpleicons.org/shadcnui/FFFFFF" width="48" height="48" alt="shadcn/ui" />
-</p>
+  <img src="https://skillicons.dev/icons?i=html,css,sass,js,ts,react,vite,tailwind,nodejs,express,mongodb,git,github,githubactions,vscode,firebase,nextjs,vitest,nestjs,postman,vercel,graphql,cloudflare,docker&perline=8" />
+ </p>
+
+[![Wakuma's GitHub stats](https://github-readme-stats.vercel.app/api?username=wakuma-dev&show_icons=true&theme=transparent)](https://github.com/wakuma-dev/github-readme-stats)
 
 <p align="center">Hey 👋, Welcome to My Github Zone!</p>
 <p align="left">🧑‍💻 Full-Stack Web Developer</p>
